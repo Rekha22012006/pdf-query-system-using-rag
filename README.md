@@ -78,5 +78,5 @@ Generated Answer
 
 ## Author
 
-Your Name
+G.Rekha vinaya veni
 B.Tech - Computer Science and Artificial Intelligence
